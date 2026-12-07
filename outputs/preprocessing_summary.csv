@@ -1,0 +1,8 @@
+metric,value
+output_columns,31.0
+learned_median_age,38.0
+training_scaler_mean_tenure,22.65277777777778
+full_data_mean_tenure,22.46
+training_missing_after_transform,0.0
+validation_missing_after_transform,0.0
+test_missing_after_transform,0.0

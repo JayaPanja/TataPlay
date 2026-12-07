@@ -1,0 +1,3 @@
+model,parameter_combinations,cv_fits,best_parameters,best_mean_cv_f1,cv_f1_std
+Logistic Regression,5,25,{'classifier__C': 100},0.5073073164050608,0.03516537029933597
+Random Forest,45,225,"{'classifier__max_depth': 8, 'classifier__max_features': 5, 'classifier__n_estimators': 100}",0.43854471624586566,0.06136482318502486

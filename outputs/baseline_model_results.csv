@@ -1,0 +1,5 @@
+model,training_accuracy,validation_accuracy,validation_precision,validation_recall,validation_churn_f1
+Majority baseline (always stays),,0.785,0.0,0.0,0.0
+Logistic Regression,0.8333333333333334,0.833,0.646,0.495,0.56
+Unrestricted Decision Tree,1.0,0.75,0.429,0.495,0.459
+Random Forest,1.0,0.823,0.625,0.437,0.514
