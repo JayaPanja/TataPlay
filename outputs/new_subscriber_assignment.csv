@@ -1,0 +1,5 @@
+segment_id,segment_name,euclidean_distance,nearest
+3,At-Risk,0.1529471858536735,True
+0,Casual Subscribers,1.7082664758029578,False
+1,Engaged Viewers,2.0936650109779604,False
+2,Premium,3.1170353547743077,False

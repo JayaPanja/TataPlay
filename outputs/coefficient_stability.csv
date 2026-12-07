@@ -1,0 +1,11 @@
+subsample_random_state,model,hours_watched_per_week_coefficient
+0,LinearRegression,-5.731494761514398
+0,Ridge_alpha_30,13.25981578093536
+1,LinearRegression,-1.7121639243986948
+1,Ridge_alpha_30,15.553739622958046
+2,LinearRegression,-4.8385570093482055
+2,Ridge_alpha_30,13.58118931753601
+3,LinearRegression,-7.736449235337231
+3,Ridge_alpha_30,13.02367346204125
+4,LinearRegression,-4.733468527153043
+4,Ridge_alpha_30,13.786054501391911
