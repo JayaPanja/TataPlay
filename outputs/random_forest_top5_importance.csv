@@ -1,0 +1,6 @@
+feature,importance
+numeric__support_calls_90d,0.19612241003586522
+numeric__recency_days,0.09064598085253882
+numeric__tenure_months,0.08184598227173234
+numeric__n_success_6m,0.07859055738299943
+numeric__hd_hours_per_week,0.06680165501038611

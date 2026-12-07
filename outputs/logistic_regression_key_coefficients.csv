@@ -1,0 +1,4 @@
+feature,coefficient,sign,business_reading
+numeric__support_calls_90d,1.0746821349127917,positive,More recent support calls are associated with higher predicted churn risk.
+numeric__tenure_months,-0.5111594532404528,negative,Longer customer tenure is associated with lower predicted churn risk.
+numeric__n_failed_6m,0.21107427482189073,positive,More failed recharge attempts are associated with higher predicted churn risk.
